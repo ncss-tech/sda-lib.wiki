@@ -1,6 +1,16 @@
-Welcome to the sda-lib wiki!
+# Introduction
+
+# General suggestions and limitations
 
 
-```sql
-SELECT * from chorizon where cokey = "1";
-```
+
+# Filtering and sorting strategies
+
+# Aggregation strategies
+
+
+# Spatial Data
+
+## Spatial filters
+
+## Results that contain spatial data
